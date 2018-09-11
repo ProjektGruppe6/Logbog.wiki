@@ -21,3 +21,4 @@ Referat:
 •	Hvad forventes af os, såvel som af Henrik og hinanden?
 •	Hvad skal laves til næste gang?
 •	Brainstorm ideer til næste gang. Alle ideer er acceptable.
+
