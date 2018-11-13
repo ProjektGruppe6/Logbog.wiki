@@ -1,7 +1,7 @@
 Logbog:
 Gruppelog: Uge 45 Tirsdag – Projektarbejde.
-Sted: Ø28-507b-2
-Tidspunkt: 8:30 - 15
+Sted: --
+Tidspunkt: 8:30 - 12
 
 Tilstede: Amsal Kurtovic, Daniel Szenczi Abraham Thomsen, Jonas Sigerseth Grøn, Alexander.
 
